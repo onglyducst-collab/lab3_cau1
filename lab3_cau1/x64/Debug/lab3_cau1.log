@@ -1,0 +1,12 @@
+﻿  TamGiac.cpp
+D:\code\oop\lab3_cau1\TamGiac.cpp(35,11): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\code\oop\lab3_cau1\TamGiac.cpp(36,11): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\code\oop\lab3_cau1\TamGiac.cpp(37,11): warning C4244: '=': conversion from 'double' to 'float', possible loss of data
+D:\code\oop\lab3_cau1\TamGiac.cpp(133,12): warning C4244: 'initializing': conversion from 'double' to 'float', possible loss of data
+D:\code\oop\lab3_cau1\TamGiac.cpp(203,14): warning C4244: '=': conversion from 'float' to 'LONG', possible loss of data
+D:\code\oop\lab3_cau1\TamGiac.cpp(204,14): warning C4244: '=': conversion from 'float' to 'LONG', possible loss of data
+D:\code\oop\lab3_cau1\TamGiac.cpp(206,14): warning C4244: '=': conversion from 'float' to 'LONG', possible loss of data
+D:\code\oop\lab3_cau1\TamGiac.cpp(207,14): warning C4244: '=': conversion from 'float' to 'LONG', possible loss of data
+D:\code\oop\lab3_cau1\TamGiac.cpp(209,14): warning C4244: '=': conversion from 'float' to 'LONG', possible loss of data
+D:\code\oop\lab3_cau1\TamGiac.cpp(210,14): warning C4244: '=': conversion from 'float' to 'LONG', possible loss of data
+  lab3_cau1.vcxproj -> D:\code\oop\lab3_cau1\x64\Debug\lab3_cau1.exe
